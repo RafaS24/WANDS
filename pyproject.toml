@@ -1,0 +1,13 @@
+[project]
+name = "wands"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "networkx>=3.7",
+    "node2vec>=0.4.3",
+    "pandas>=3.1.2",
+    "pandas-stubs~=3.1.1",
+    "scikit-learn>=1.9.1",
+    "setuptools<81",
+]
